@@ -6,7 +6,7 @@ export default async function Timeline() {
   const t = await getTranslations("KA220");
 
   return (
-    <section className="mx-auto w-full max-w-6xl px-5 py-12">
+    <section className="mx-auto w-full max-w-7xl px-5 py-12">
       <h2 className="mb-6 text-2xl font-extrabold text-fg">{t("timeline")}</h2>
 
       <div>

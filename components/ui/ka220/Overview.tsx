@@ -6,7 +6,7 @@ export default async function Overview() {
   const t = await getTranslations("KA220");
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-5 py-12">
+    <div className="mx-auto w-full max-w-7xl px-5 py-12">
       <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
         {keys.map((k) => (
           <div key={k} className="rounded-2xl bg-surface-2 p-6">
