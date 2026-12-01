@@ -624,6 +624,59 @@
       "application-process": "Application process",
       "learning-agreement": "Learning agreement",
       "applicable-rates": "Applicable rates"
+    },
+    "KA220": {
+      "title":"KA220-HED · COOPERATION PARTNERSHIP",
+      "sub-title": "ENERGET",
+      "desc":"Empowering Next-gen Energy Leaders for a Green Energy Transition",
+      "duration":"Duration: ",
+      "date":"1.10.2025 – 30.09.2027",
+      "budget":"Budget: ", 
+      "amount":"€120,000",
+      "open-call":"OPEN CALL",
+      "header":"Summer School on Energy Communities",
+      "topic":"27 September – 4 October 2026 · Ss. Cyril and Methodius University, Skopje (Faculty of Mechanical Engineering), North Macedonia. Open to Master's students in energy, electrical, mechanical, environmental engineering, sustainability, energy policy or economics. Three KUT students will be selected.",
+      "Apply-button":"Apply",
+      "deadline":"Deadline: 30.06.2026",
+      "mission": {
+      "title": "Mission",
+      "text": "Empower next-gen energy leaders for the green transition through a 24-month Erasmus+ KA220-HED partnership."
+      },
+      "vision": {
+      "title": "Vision",
+      "text": "Co-create an interdisciplinary master's course on energy communities, pilot it in a summer school, and produce localized playbooks for North Macedonia, Bosnia & Herzegovina, Greece and Poland."
+      },
+      "goal": {
+      "title": "Goal",
+      "text": "Accelerate citizen-driven renewable energy adoption through education and practical guides."
+      },
+      "consortium": "Consortium",
+      "leader": "Leader",
+      "partner": "Partner",
+      "workPackages": "Work packages",
+      "wp1": {
+        "title": "Project Management",
+        "text": "Ensures smooth coordination, progress reporting, and financial transparency throughout the 24-month duration."
+      },
+      "wp2": {
+        "title": "Curriculum Creation",
+        "text": "Development of a 12-week interdisciplinary master's course integrating policy, technology, environment, society and economics of energy communities."
+      },
+      "wp3": {
+        "title": "Testing & International Summer School",
+        "text": "A 5-day intensive summer school hosted in North Macedonia. Twelve students (3 per partner university) test the curriculum through lectures, workshops and case studies."
+      },
+      "wp4": {
+        "title": "Localized Playbooks on Energy Communities",
+        "text": "Led by KUT — four country-specific practical guides for municipalities, citizens and SMEs to establish energy communities, published in Polish, Macedonian, Greek and Bosnian."
+      },
+      "timeline": "Timeline",
+      "tl1": { "date": "Oct – Dec 2025", "text": "Needs assessment and course structure design" },
+      "tl2": { "date": "Jan – Sep 2026", "text": "Course content development" },
+      "tl3": { "date": "Feb – Apr 2026", "text": "Internal review workshop" },
+      "tl4": { "date": "May – Sep 2026", "text": "Summer School preparation and organisation" },
+      "tl5": { "date": "Oct 2026 – Sep 2027", "text": "Playbook drafting, refinement, dissemination and course implementation" }
+
     }
     
 }
