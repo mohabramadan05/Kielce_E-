@@ -607,7 +607,7 @@
     "STA": "STA przyjazd",
     "STA_O": "STA wyjazd",
     "Completed": "Ukończone kohorty",
-    "expired":"ważne do",
+    "expired": "ważne do",
     "brazil": "Brazylia",
     "malaysia": "Malezja",
     "ukraine": "Ukraina",
@@ -623,5 +623,137 @@
     "application-process": "Proces rekrutacji",
     "learning-agreement": "Porozumienie o programie studiów (Learning Agreement)",
     "applicable-rates": "Obowiązujące stawki"
+  },
+  "short-term": {
+    "section_label": "STUDENCI WYJEŻDŻAJĄCY · KRÓTKOTERMINOWO",
+    "title": "Mobilność krótkoterminowa",
+    "intro": "Blended Intensive Programme (BIP) to krótka, intensywna mobilność wykorzystująca innowacyjne metody nauczania i uczenia się, w tym współpracę online. Przygotowywana jest przez co najmniej trzy uczelnie partnerskie współpracujące w ramach programu Erasmus+, łącząc krótki pobyt fizyczny za granicą z niezbędnym komponentem wirtualnym. Uczestnicy zdobywają minimum 3 ECTS.",
+    "available_mobilities_heading": "Dostępne mobilności",
+    "dates_label": "Termin",
+    "ects_label": "ECTS",
+    "participants_label": "Uczestnicy",
+    "mobilities": [
+      {
+        "place": "KLAIPĖDA, LITWA",
+        "title": "Współczesne wyzwania zarządzania w otoczeniu biznesowym",
+        "format": "Stacjonarnie",
+        "dates": "—",
+        "ects": 3,
+        "participants": 20,
+        "description": "Zapewnia skuteczne umiejętności zarządzania rozwojem zawodowym dla współczesnego miejsca pracy, najlepsze praktyki, kluczowe wyzwania zarządcze oraz kulturę ciągłego uczenia się. Otwarte dla studentów studiów licencjackich na kierunkach [unclear].",
+        "buttons": [
+          "Zapisz się",
+          "Program wstępny"
+        ]
+      },
+      {
+        "place": "ANKARA, TURCJA",
+        "title": "Techniki badawcze (ELLRT 305)",
+        "format": "Online",
+        "dates": "—",
+        "ects": 3,
+        "participants": 15,
+        "description": "Łączy studentów o różnym pochodzeniu akademickim i kulturowym, by poznać interdyscyplinarne metody badawcze, z naciskiem na język i literaturę angielską. Otwarte dla studentów filologii angielskiej, inżynierii i pokrewnych dziedzin.",
+        "buttons": [
+          "Karta informacyjna",
+          "Karta technik"
+        ]
+      },
+      {
+        "place": "ANKARA, TURCJA",
+        "title": "Bezpieczeństwo międzynarodowe: globalne zagrożenia i współpraca",
+        "format": "Stacjonarnie",
+        "dates": "—",
+        "ects": 3,
+        "participants": 15,
+        "description": "Skupia się na współczesnych globalnych wyzwaniach bezpieczeństwa i mechanizmach współpracy międzynarodowej, zachęcając do krytycznej analizy dynamiki bezpieczeństwa w systemie międzynarodowym. Przede wszystkim otwarte dla studentów zagranicznych i innych osób zainteresowanych tą dziedziną.",
+        "buttons": [
+          "Karta informacyjna",
+          "Arkusz informacji"
+        ]
+      }
+    ],
+    "past_mobilities_note": "Poprzednie mobilności BIP są zarchiwizowane [unclear]. Zapytaj swojego koordynatora wydziałowego o nadchodzące nabory.",
+    "application_steps": {
+      "heading": "Zgłoszenie krok po kroku",
+      "time_frame": {
+        "title": "Harmonogram",
+        "items": [
+          "Cała fizyczna mobilność na uczelni przyjmującej trwa [unclear] dni.",
+          "Komponent wirtualny (spotkania online) odbywa się równolegle.",
+          "Czas trwania każdego komponentu ustala uczelnia przyjmująca."
+        ]
+      },
+      "green_travel": {
+        "title": "Zielony transport",
+        "text": "Uznany zielony transport (autobus, pociąg lub wspólny przejazd) dla co najmniej 2 osób podróżujących do tego samego celu daje studentom dodatkowe [unclear].",
+        "link": "Oświadczenie o zielonym transporcie →"
+      },
+      "insurance": {
+        "title": "Ubezpieczenie",
+        "text": "Kopia ubezpieczenia medycznego (EHIC), ważnego przez cały okres fizycznej mobilności za granicą, musi zostać przekazana do Działu Współpracy Międzynarodowej."
+      },
+      "before_mobility": {
+        "title": "Przed mobilnością",
+        "text": "Złóż w Dziale Współpracy Międzynarodowej, pokój [unclear]:",
+        "items": [
+          "Formularz rejestracyjny z ankietą, zaakceptowany przez koordynatora wydziałowego i dziekana/dyrektora szkoły doktorskiej.",
+          "Indywidualną decyzję o nominacji przez uczelnię przyjmującą [unclear].",
+          "Formularz zgłoszeniowy i Learning Agreement, zaakceptowane przez uczelnię przyjmującą."
+        ]
+      },
+      "after_mobility": {
+        "title": "PO MOBILNOŚCI",
+        "text": "Przedstaw zaświadczenie o uczestnictwie i wypełnij ankietę online."
+      }
+    },
+    "funding": {
+      "heading": "Finansowanie",
+      "rates_note": "Stawki dla projektów [unclear], obowiązują do [unclear].",
+      "daily_grants": [
+        {
+          "label": "Dieta dzienna · [unclear] dni",
+          "amount": "70 EUR",
+          "day": "/ dzień"
+        },
+        {
+          "label": "Dieta dzienna · [unclear] dni",
+          "amount": "50 EUR",
+          "day": "/ dzień"
+        }
+      ],
+      "lump_sum": {
+        "title": "Ryczałt na podróż",
+        "note": "Kwota na uczestnika zależy od odległości do miasta przyjmującego. Dodatek za zielony transport dotyczy tylko miejsc, gdzie jest wskazany.",
+        "legend": [
+          "Zielony transport",
+          "Standardowy"
+        ]
+      }
+    },
+    "required_documents": {
+      "heading": "Wymagane dokumenty",
+      "items": [
+        "Formularz rejestracyjny",
+        "Ankieta",
+        "Learning Agreement",
+        "Formularz zgłoszeniowy",
+        "Oświadczenie o zielonym transporcie"
+      ]
+    },
+    "cta": {
+      "title": "Zainteresowany mobilnością krótkoterminową?",
+      "text": "Porozmawiaj z koordynatorem wydziałowym o aktualnych naborach lub skontaktuj się z Działem Współpracy Międzynarodowej.",
+      "buttons": [
+         {
+          "label": "Znajdź swojego koordynatora →",
+          "target": "/coordinators"
+        },
+        {
+          "label": "Contact us →",
+          "target":"Skontaktuj się z nami →"
+        }
+      ]
+    }
   }
 }
