@@ -755,5 +755,134 @@
         }
       ]
     }
+<<<<<<< HEAD
   }
+=======
+   
+  ,"incoming": {
+      "title": "FOR EXCHANGE STUDENTS",
+      "sub-title": "Incoming students",
+      "desc": "Everything you need to plan, apply for, and complete an Erasmus+ exchange semester at Kielce University of Technology.",
+      "step-1": "STEP 1",
+      "step-1-title": "Get nominated",
+      "step-1-desc": "Your home university nominates you to KUT through the inter-institutional agreement.",
+      "step-2": "STEP 2",
+      "step-2-title": "Apply online",
+      "step-2-desc": "Submit the application form, Learning Agreement, and required documents by the deadline.",
+      "step-3": "STEP 3",
+      "step-3-title": "Get accepted",
+      "step-3-desc": "Receive your Letter of Acceptance and start planning accommodation and travel.",
+      "step-4": "STEP 4",
+      "step-4-title": "Arrive and settle in",
+      "step-4-desc": "Attend orientation week, register for courses, and get your student ID and residence documents.",
+      "app": "Application process",
+      "p1": "Get nominated by your home university's international office.",
+      "p2": "Fill in the online application form and Learning Agreement.",
+      "p3": "Submit your Erasmus+ Grant Agreement, transcript of records, and language certificate.",
+      "p4": "Receive your Letter of Acceptance from KUT.",
+      "p5": "Arrange accommodation, insurance, and travel.",
+      "app-btn": "Full application guide",
+      "deadlines": "Key deadlines",
+      "winter": "Winter semester (Oct–Feb)",
+      "winter-deadline": "15 June",
+      "summer": "Summer semester (Feb–Jun)",
+      "summer-deadline": "30 November",
+      "deadlines-desc": "Nominations should reach the coordinator before the application deadline to allow time for course registration.",
+      "docs": "Documents and forms",
+      "learn-doc": "Learning Agreement",
+      "app-doc": "Application form",
+      "rate-doc": "Rates and grants",
+      "info": "Practical information",
+      "accomodation": "Accommodation",
+      "accomodation-desc": "Rooms in KUT's student dormitories are reserved for incoming Erasmus+ students, close to the campus.",
+      "insurance": "Insurance",
+      "insurance-desc": "EU/EEA students bring their EHIC; non-EU students must arrange private health insurance valid in Poland.",
+      "language": "Language courses",
+      "language-desc": "Polish and English preparatory classes are offered before and during the semester.",
+      "ready-title": "Ready to apply?",
+      "ready-desc": "Contact your home institution's international office to get nominated, then reach out to us with any questions.",
+      "ready-btn": "Contact us"
+    },
+    "Ka-171": {
+      "title": "INTERNATIONAL MOBILITY",
+      "sub-title": "KA-171 partner countries",
+      "desc": "Mobility involving third countries not associated to the Programme _ supporting exchange between EU member states and partner instituations worldwide",
+      "countries-header": "KA 171 2024 _ currently available",
+      "validation-date": "Valid untill 31.07.2026",
+      "SMS": "SMS incoming",
+      "STA": "STA incoming",
+      "STA_O": "STA outgoing",
+      "Completed": "Completed cohorts",
+      "expired":"valid until",
+      "brazil": "Brazil",
+      "malaysia": "Malaysia",
+      "ukraine": "Ukraine",
+      "india": "India",
+      "china": "China",
+      "jordan": "Jordan",
+      "Rules-header": "Rules and application forms",
+      "staff-title": "Staff mobility for teaching/training (STA/STT)",
+      "student-title": "Student mobility for studies (SMS)",
+      "Rules-form": "Rules",
+      "STA-form": "STA application form",
+      "STT-form": "STT application form",
+      "application-process": "Application process",
+      "learning-agreement": "Learning agreement",
+      "applicable-rates": "Applicable rates"
+    },
+    "KA220": {
+      "title":"KA220-HED · COOPERATION PARTNERSHIP",
+      "sub-title": "ENERGET",
+      "desc":"Empowering Next-gen Energy Leaders for a Green Energy Transition",
+      "duration":"Duration: ",
+      "date":"1.10.2025 – 30.09.2027",
+      "budget":"Budget: ", 
+      "amount":"€120,000",
+      "open-call":"OPEN CALL",
+      "header":"Summer School on Energy Communities",
+      "topic":"27 September – 4 October 2026 · Ss. Cyril and Methodius University, Skopje (Faculty of Mechanical Engineering), North Macedonia. Open to Master's students in energy, electrical, mechanical, environmental engineering, sustainability, energy policy or economics. Three KUT students will be selected.",
+      "Apply-button":"Apply",
+      "deadline":"Deadline: 30.06.2026",
+      "mission": {
+      "title": "Mission",
+      "text": "Empower next-gen energy leaders for the green transition through a 24-month Erasmus+ KA220-HED partnership."
+      },
+      "vision": {
+      "title": "Vision",
+      "text": "Co-create an interdisciplinary master's course on energy communities, pilot it in a summer school, and produce localized playbooks for North Macedonia, Bosnia & Herzegovina, Greece and Poland."
+      },
+      "goal": {
+      "title": "Goal",
+      "text": "Accelerate citizen-driven renewable energy adoption through education and practical guides."
+      },
+      "consortium": "Consortium",
+      "leader": "Leader",
+      "partner": "Partner",
+      "workPackages": "Work packages",
+      "wp1": {
+        "title": "Project Management",
+        "text": "Ensures smooth coordination, progress reporting, and financial transparency throughout the 24-month duration."
+      },
+      "wp2": {
+        "title": "Curriculum Creation",
+        "text": "Development of a 12-week interdisciplinary master's course integrating policy, technology, environment, society and economics of energy communities."
+      },
+      "wp3": {
+        "title": "Testing & International Summer School",
+        "text": "A 5-day intensive summer school hosted in North Macedonia. Twelve students (3 per partner university) test the curriculum through lectures, workshops and case studies."
+      },
+      "wp4": {
+        "title": "Localized Playbooks on Energy Communities",
+        "text": "Led by KUT — four country-specific practical guides for municipalities, citizens and SMEs to establish energy communities, published in Polish, Macedonian, Greek and Bosnian."
+      },
+      "timeline": "Timeline",
+      "tl1": { "date": "Oct – Dec 2025", "text": "Needs assessment and course structure design" },
+      "tl2": { "date": "Jan – Sep 2026", "text": "Course content development" },
+      "tl3": { "date": "Feb – Apr 2026", "text": "Internal review workshop" },
+      "tl4": { "date": "May – Sep 2026", "text": "Summer School preparation and organisation" },
+      "tl5": { "date": "Oct 2026 – Sep 2027", "text": "Playbook drafting, refinement, dissemination and course implementation" }
+
+    }
+    
+>>>>>>> e6596dd80092ff2c905744bd6b8bbef729ec5c8f
 }
