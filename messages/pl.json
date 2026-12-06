@@ -750,13 +750,13 @@
           "target": "/coordinators"
         },
         {
-          "label": "Contact us →",
-          "target": "Skontaktuj się z nami →"
+          "label": "Skontaktuj się z nami →",
+          "target": "/contact"
         }
       ]
     }
   },
-  "KA220": {
+  "KA220":{
     "title": "KA220-HED · PARTNERSTWO NA RZECZ WSPÓŁPRACY",
     "sub-title": "ENERGET",
     "desc": "Wzmacnianie pozycji przyszłych liderów sektora energetycznego na rzecz zielonej transformacji",
@@ -802,25 +802,67 @@
       "text": "Pod kierownictwem KUT — cztery praktyczne poradniki dla poszczególnych krajów, skierowane do samorządów, mieszkańców i MŚP, opisujące tworzenie społeczności energetycznych; publikowane po polsku, macedońsku, grecku i bośniacku."
     },
     "timeline": "Harmonogram",
-    "tl1": {
-      "date": "Paź – Gru 2025",
-      "text": "Analiza potrzeb i projekt struktury kursu"
-    },
-    "tl2": {
-      "date": "Sty – Wrz 2026",
-      "text": "Opracowanie treści kursu"
-    },
-    "tl3": {
-      "date": "Lut – Kwi 2026",
-      "text": "Wewnętrzne warsztaty przeglądowe"
-    },
-    "tl4": {
-      "date": "Maj – Wrz 2026",
-      "text": "Przygotowanie i organizacja szkoły letniej"
-    },
-    "tl5": {
-      "date": "Paź 2026 – Wrz 2027",
-      "text": "Opracowanie, doprecyzowanie i upowszechnianie poradników oraz wdrożenie kursu"
-    }
-  }
+    "tl1": { "date": "Paź – Gru 2025", "text": "Analiza potrzeb i projekt struktury kursu" },
+    "tl2": { "date": "Sty – Wrz 2026", "text": "Opracowanie treści kursu" },
+    "tl3": { "date": "Lut – Kwi 2026", "text": "Wewnętrzne warsztaty przeglądowe" },
+    "tl4": { "date": "Maj – Wrz 2026", "text": "Przygotowanie i organizacja szkoły letniej" },
+    "tl5": { "date": "Paź 2026 – Wrz 2027", "text": "Opracowanie, doprecyzowanie i upowszechnianie poradników oraz wdrożenie kursu" }
+  },
+  "Internship": {
+  "badge": "Studenci wyjeżdżający · SMT",
+  "title": "Praktyki",
+  "subtitle": "Odbądź praktykę w firmie, instytucji lub organizacji w kraju uczestniczącym w programie.",
+  "infoTitle": "Informacje ogólne",
+  "info": [
+    "Rekrutacja jest otwarta w sposób ciągły lub do momentu wykorzystania ostatniego dostępnego miejsca.",
+    "Praktyki można odbyć na każdym cyklu studiów lub bezpośrednio po ukończeniu studiów jako absolwent — aplikuj, mając jeszcze status studenta; wyjazd musi nastąpić w ciągu roku od ukończenia studiów.",
+    "Wybrana instytucja, przedsiębiorstwo lub firma musi znajdować się w kraju uczestniczącym w programie Erasmus+.",
+    "Praktyka może trwać od 2 do 12 miesięcy."
+  ],
+  "skillsTitle": "Najbardziej cenione obszary kompetencji cyfrowych",
+  "skills": [
+    "Marketing cyfrowy",
+    "Projektowanie aplikacji / stron / skryptów",
+    "Instalacja i zarządzanie sieciami",
+    "Cyberbezpieczeństwo",
+    "Programowanie i szkolenie robotów",
+    "Zastosowania AI"
+  ],
+  "howTitle": "Jak to działa",
+  "step1": {
+    "label": "Krok 1 · Znajdź miejsce praktyk",
+    "items": [
+      "Wypełnij formularz online — Erasmus+ Praktyki.",
+      "Wypełnij kwestionariusz i zbierz wszystkie wymagane podpisy; po zakwalifikowaniu zostaniesz powiadomiony.",
+      "Wraz z koordynatorem wydziałowym przygotuj Porozumienie o programie praktyki oraz Umowę szkoleniową — oba dokumenty muszą być zaakceptowane przed rozpoczęciem praktyki."
+    ],
+    "link": "Koordynatorzy wydziałowi"
+  },
+  "step2": {
+    "label": "Krok 2 · Przed praktyką",
+    "items": [
+      "Co najmniej 5 tygodni przed wyjazdem złóż „wniosek wyjazdowy” (wydrukowany dwustronnie) w pokoju 4.20C.",
+      "Twoje konto bankowe musi być w euro, aby otrzymać stypendium.",
+      "Umowa finansowa musi zostać podpisana tydzień przed wyjazdem.",
+      "Po otrzymaniu dostępu wykonaj online test językowy."
+    ]
+  },
+  "step3": {
+    "label": "Krok 3 · Po mobilności",
+    "items": [
+      "Złóż papierową wersję Zaświadczenia o pobycie.",
+      "Prześlij krótką opinię o swoim wyjeździe do Działu Współpracy Międzynarodowej."
+    ]
+  },
+  "grantTitle": "Stawki stypendium",
+  "grantSub": "Umowa 24 — aktualne stawki według grup krajów.",
+  "group1": "Grupa I — 820 EUR/miesiąc",
+  "group2": "Grupa II — 820 EUR/miesiąc",
+  "group3": "Grupa III — 750 EUR/miesiąc",
+  "grantNote": "Grupy I i II otrzymują po 820 EUR miesięcznie, grupa III — 750 EUR miesięcznie. Studenci, którzy w semestrze poprzedzającym wyjazd otrzymywali stypendium socjalne, dostają dodatkowo 250 EUR miesięcznie. Ryczałtowe stawki podróży są takie same jak na stronie Studia.",
+  "offersTitle": "Oferty praktyk",
+  "ctaTitle": "Masz upatrzone miejsce praktyk?",
+  "ctaText": "Skontaktuj się z koordynatorem wydziałowym lub Działem Współpracy Międzynarodowej.",
+  "ctaButton": "Skontaktuj się"
+}
 }
