@@ -624,7 +624,6 @@
     "learning-agreement": "Porozumienie o programie studiów (Learning Agreement)",
     "applicable-rates": "Obowiązujące stawki"
   },
-<<<<<<< HEAD
   "short-term": {
     "section_label": "STUDENCI WYJEŻDŻAJĄCY · KRÓTKOTERMINOWO",
     "title": "Mobilność krótkoterminowa",
@@ -746,41 +745,41 @@
       "title": "Zainteresowany mobilnością krótkoterminową?",
       "text": "Porozmawiaj z koordynatorem wydziałowym o aktualnych naborach lub skontaktuj się z Działem Współpracy Międzynarodowej.",
       "buttons": [
-         {
+        {
           "label": "Znajdź swojego koordynatora →",
           "target": "/coordinators"
         },
         {
           "label": "Contact us →",
-          "target":"Skontaktuj się z nami →"
+          "target": "Skontaktuj się z nami →"
         }
       ]
     }
-=======
-  "KA220":{
+  },
+  "KA220": {
     "title": "KA220-HED · PARTNERSTWO NA RZECZ WSPÓŁPRACY",
-    "sub-title":"ENERGET",
-    "desc":"Wzmacnianie pozycji przyszłych liderów sektora energetycznego na rzecz zielonej transformacji",
-    "duration":"Czas trwania: ",
-    "date":"1.10.2025 – 30.09.2027",
-    "budget":"Budżet: ",
-    "amount":"€120,000",
-    "open-call":"NABÓR ZGŁOSZEŃ",
-    "header":"Szkoła letnia poświęcona wspólnotom energetycznym",
-    "topic":"27 września – 4 października 2026 r. · Uniwersytet Świętych Cyryla i Metodego w Skopje (Wydział Inżynierii Mechanicznej), Macedonia Północna. Oferta skierowana do studentów studiów magisterskich na kierunkach: energetyka, elektrotechnika, inżynieria mechaniczna, inżynieria środowiska, zrównoważony rozwój, polityka energetyczna lub ekonomia. Wybranych zostanie troje studentów KUT.",
-    "Apply-button":"Zastosuj",
-    "deadline":"Termin składania wniosków: 15 czerwca 2026 r.",
+    "sub-title": "ENERGET",
+    "desc": "Wzmacnianie pozycji przyszłych liderów sektora energetycznego na rzecz zielonej transformacji",
+    "duration": "Czas trwania: ",
+    "date": "1.10.2025 – 30.09.2027",
+    "budget": "Budżet: ",
+    "amount": "€120,000",
+    "open-call": "NABÓR ZGŁOSZEŃ",
+    "header": "Szkoła letnia poświęcona wspólnotom energetycznym",
+    "topic": "27 września – 4 października 2026 r. · Uniwersytet Świętych Cyryla i Metodego w Skopje (Wydział Inżynierii Mechanicznej), Macedonia Północna. Oferta skierowana do studentów studiów magisterskich na kierunkach: energetyka, elektrotechnika, inżynieria mechaniczna, inżynieria środowiska, zrównoważony rozwój, polityka energetyczna lub ekonomia. Wybranych zostanie troje studentów KUT.",
+    "Apply-button": "Zastosuj",
+    "deadline": "Termin składania wniosków: 15 czerwca 2026 r.",
     "mission": {
-    "title": "Misja",
-    "text": "Kształcenie nowego pokolenia liderów energetyki na rzecz zielonej transformacji w ramach 24-miesięcznego partnerstwa Erasmus+ KA220-HED."
+      "title": "Misja",
+      "text": "Kształcenie nowego pokolenia liderów energetyki na rzecz zielonej transformacji w ramach 24-miesięcznego partnerstwa Erasmus+ KA220-HED."
     },
     "vision": {
-    "title": "Wizja",
-    "text": "Wspólne stworzenie interdyscyplinarnego kursu magisterskiego o społecznościach energetycznych, przetestowanie go w szkole letniej oraz opracowanie lokalnych poradników dla Macedonii Północnej, Bośni i Hercegowiny, Grecji i Polski."
+      "title": "Wizja",
+      "text": "Wspólne stworzenie interdyscyplinarnego kursu magisterskiego o społecznościach energetycznych, przetestowanie go w szkole letniej oraz opracowanie lokalnych poradników dla Macedonii Północnej, Bośni i Hercegowiny, Grecji i Polski."
     },
     "goal": {
-    "title": "Cel",
-    "text": "Przyspieszenie przyjmowania odnawialnych źródeł energii przez obywateli dzięki edukacji i praktycznym poradnikom."
+      "title": "Cel",
+      "text": "Przyspieszenie przyjmowania odnawialnych źródeł energii przez obywateli dzięki edukacji i praktycznym poradnikom."
     },
     "consortium": "Konsorcjum",
     "leader": "Lider",
@@ -803,11 +802,25 @@
       "text": "Pod kierownictwem KUT — cztery praktyczne poradniki dla poszczególnych krajów, skierowane do samorządów, mieszkańców i MŚP, opisujące tworzenie społeczności energetycznych; publikowane po polsku, macedońsku, grecku i bośniacku."
     },
     "timeline": "Harmonogram",
-    "tl1": { "date": "Paź – Gru 2025", "text": "Analiza potrzeb i projekt struktury kursu" },
-    "tl2": { "date": "Sty – Wrz 2026", "text": "Opracowanie treści kursu" },
-    "tl3": { "date": "Lut – Kwi 2026", "text": "Wewnętrzne warsztaty przeglądowe" },
-    "tl4": { "date": "Maj – Wrz 2026", "text": "Przygotowanie i organizacja szkoły letniej" },
-    "tl5": { "date": "Paź 2026 – Wrz 2027", "text": "Opracowanie, doprecyzowanie i upowszechnianie poradników oraz wdrożenie kursu" }
->>>>>>> e6596dd80092ff2c905744bd6b8bbef729ec5c8f
+    "tl1": {
+      "date": "Paź – Gru 2025",
+      "text": "Analiza potrzeb i projekt struktury kursu"
+    },
+    "tl2": {
+      "date": "Sty – Wrz 2026",
+      "text": "Opracowanie treści kursu"
+    },
+    "tl3": {
+      "date": "Lut – Kwi 2026",
+      "text": "Wewnętrzne warsztaty przeglądowe"
+    },
+    "tl4": {
+      "date": "Maj – Wrz 2026",
+      "text": "Przygotowanie i organizacja szkoły letniej"
+    },
+    "tl5": {
+      "date": "Paź 2026 – Wrz 2027",
+      "text": "Opracowanie, doprecyzowanie i upowszechnianie poradników oraz wdrożenie kursu"
+    }
   }
 }
