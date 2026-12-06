@@ -20,13 +20,6 @@ const allCountries = (
   feature(topology, topology.objects.countries) as FeatureCollection<Geometry, { name: string }>
 ).features as Feature<Geometry, { name: string }>[];
 
-// country id -> color
-const colorById: Record<string, string> = {};
-grantGroups.forEach((g) => {
-  g.countries.forEach((id) => {
-    colorById[id] = g.color;
-  });
-});
 
 // draw Europe: the projection decides where each country goes on the screen
 const projection = geoMercator().center([14, 54]).scale(650).translate([W / 2, H / 2]);
@@ -39,10 +32,24 @@ const shapes = allCountries
   }))
   .filter((s) => s.d);
 
-export default function GrantMap({ children }: { children?: ReactNode }) {
+export default function GrantMap({
+  groups = grantGroups,
+  children,
+}: {
+  groups?: typeof grantGroups;
+  children?: ReactNode;
+}) {
   const svgRef = useRef<SVGSVGElement>(null);
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown> | null>(null);
   const [transform, setTransform] = useState<ZoomTransform>(zoomIdentity);
+
+    // country id -> color, only for the groups we got
+  const colorById: Record<string, string> = {};
+  groups.forEach((g) => {
+    g.countries.forEach((id) => {
+      colorById[id] = g.color;
+    });
+  });
 
   useEffect(() => {
     if (!svgRef.current) return;
@@ -64,7 +71,7 @@ export default function GrantMap({ children }: { children?: ReactNode }) {
   };
 
   return (
-  <div className="relative mt-5 overflow-hidden rounded-2xl bg-surface">
+  <div className="relative overflow-hidden rounded-2xl bg-surface">
     {/* the map itself, with the fixed shape */}
     <div className="relative" style={{ aspectRatio: `${W} / ${H}` }}>
       <svg

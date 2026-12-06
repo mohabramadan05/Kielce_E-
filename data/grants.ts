@@ -25,7 +25,14 @@ export const grantGroups = [
       "492", // Monaco
       "674", // San Marino
       "336", // Vatican City
+      "056", // Belgium
+      "040", // Austria
     ],
+    codes: [
+      "no", "se", "dk", "ie", "de", "fr", "is", "it", "li", "lu",
+      "nl", "ch", "gb", "fo", "ad", "mc", "sm", "va", "be", "at",
+    ],
+    
   },
   {
     key: "group2",
@@ -42,6 +49,7 @@ export const grantGroups = [
       "705", // Slovenia
       "724", // Spain
     ],
+    codes: ["cy", "cz", "ee", "lv", "gr", "mt", "pt", "sk", "si", "es"],
   },
   {
     key: "group3",
@@ -56,5 +64,6 @@ export const grantGroups = [
       "792", // Turkey
       "807", // North Macedonia
     ],
+    codes: ["bg", "hr", "hu", "lt", "ro", "rs", "tr", "mk"],
   },
 ];
