@@ -745,7 +745,7 @@
       "title": "Zainteresowany mobilnością krótkoterminową?",
       "text": "Porozmawiaj z koordynatorem wydziałowym o aktualnych naborach lub skontaktuj się z Działem Współpracy Międzynarodowej.",
       "buttons": [
-         {
+        {
           "label": "Znajdź swojego koordynatora →",
           "target": "/coordinators"
         },
@@ -758,28 +758,28 @@
   },
   "KA220":{
     "title": "KA220-HED · PARTNERSTWO NA RZECZ WSPÓŁPRACY",
-    "sub-title":"ENERGET",
-    "desc":"Wzmacnianie pozycji przyszłych liderów sektora energetycznego na rzecz zielonej transformacji",
-    "duration":"Czas trwania: ",
-    "date":"1.10.2025 – 30.09.2027",
-    "budget":"Budżet: ",
-    "amount":"€120,000",
-    "open-call":"NABÓR ZGŁOSZEŃ",
-    "header":"Szkoła letnia poświęcona wspólnotom energetycznym",
-    "topic":"27 września – 4 października 2026 r. · Uniwersytet Świętych Cyryla i Metodego w Skopje (Wydział Inżynierii Mechanicznej), Macedonia Północna. Oferta skierowana do studentów studiów magisterskich na kierunkach: energetyka, elektrotechnika, inżynieria mechaniczna, inżynieria środowiska, zrównoważony rozwój, polityka energetyczna lub ekonomia. Wybranych zostanie troje studentów KUT.",
-    "Apply-button":"Zastosuj",
-    "deadline":"Termin składania wniosków: 15 czerwca 2026 r.",
+    "sub-title": "ENERGET",
+    "desc": "Wzmacnianie pozycji przyszłych liderów sektora energetycznego na rzecz zielonej transformacji",
+    "duration": "Czas trwania: ",
+    "date": "1.10.2025 – 30.09.2027",
+    "budget": "Budżet: ",
+    "amount": "€120,000",
+    "open-call": "NABÓR ZGŁOSZEŃ",
+    "header": "Szkoła letnia poświęcona wspólnotom energetycznym",
+    "topic": "27 września – 4 października 2026 r. · Uniwersytet Świętych Cyryla i Metodego w Skopje (Wydział Inżynierii Mechanicznej), Macedonia Północna. Oferta skierowana do studentów studiów magisterskich na kierunkach: energetyka, elektrotechnika, inżynieria mechaniczna, inżynieria środowiska, zrównoważony rozwój, polityka energetyczna lub ekonomia. Wybranych zostanie troje studentów KUT.",
+    "Apply-button": "Zastosuj",
+    "deadline": "Termin składania wniosków: 15 czerwca 2026 r.",
     "mission": {
-    "title": "Misja",
-    "text": "Kształcenie nowego pokolenia liderów energetyki na rzecz zielonej transformacji w ramach 24-miesięcznego partnerstwa Erasmus+ KA220-HED."
+      "title": "Misja",
+      "text": "Kształcenie nowego pokolenia liderów energetyki na rzecz zielonej transformacji w ramach 24-miesięcznego partnerstwa Erasmus+ KA220-HED."
     },
     "vision": {
-    "title": "Wizja",
-    "text": "Wspólne stworzenie interdyscyplinarnego kursu magisterskiego o społecznościach energetycznych, przetestowanie go w szkole letniej oraz opracowanie lokalnych poradników dla Macedonii Północnej, Bośni i Hercegowiny, Grecji i Polski."
+      "title": "Wizja",
+      "text": "Wspólne stworzenie interdyscyplinarnego kursu magisterskiego o społecznościach energetycznych, przetestowanie go w szkole letniej oraz opracowanie lokalnych poradników dla Macedonii Północnej, Bośni i Hercegowiny, Grecji i Polski."
     },
     "goal": {
-    "title": "Cel",
-    "text": "Przyspieszenie przyjmowania odnawialnych źródeł energii przez obywateli dzięki edukacji i praktycznym poradnikom."
+      "title": "Cel",
+      "text": "Przyspieszenie przyjmowania odnawialnych źródeł energii przez obywateli dzięki edukacji i praktycznym poradnikom."
     },
     "consortium": "Konsorcjum",
     "leader": "Lider",

@@ -756,105 +756,72 @@
       ]
     }
   },
- 
-    "KA220": {
-      "title":"KA220-HED · COOPERATION PARTNERSHIP",
-      "sub-title": "ENERGET",
-      "desc":"Empowering Next-gen Energy Leaders for a Green Energy Transition",
-      "duration":"Duration: ",
-      "date":"1.10.2025 – 30.09.2027",
-      "budget":"Budget: ", 
-      "amount":"€120,000",
-      "open-call":"OPEN CALL",
-      "header":"Summer School on Energy Communities",
-      "topic":"27 September – 4 October 2026 · Ss. Cyril and Methodius University, Skopje (Faculty of Mechanical Engineering), North Macedonia. Open to Master's students in energy, electrical, mechanical, environmental engineering, sustainability, energy policy or economics. Three KUT students will be selected.",
-      "Apply-button":"Apply",
-      "deadline":"Deadline: 30.06.2026",
-      "mission": {
+  "KA220": {
+    "title": "KA220-HED · COOPERATION PARTNERSHIP",
+    "sub-title": "ENERGET",
+    "desc": "Empowering Next-gen Energy Leaders for a Green Energy Transition",
+    "duration": "Duration: ",
+    "date": "1.10.2025 – 30.09.2027",
+    "budget": "Budget: ",
+    "amount": "€120,000",
+    "open-call": "OPEN CALL",
+    "header": "Summer School on Energy Communities",
+    "topic": "27 September – 4 October 2026 · Ss. Cyril and Methodius University, Skopje (Faculty of Mechanical Engineering), North Macedonia. Open to Master's students in energy, electrical, mechanical, environmental engineering, sustainability, energy policy or economics. Three KUT students will be selected.",
+    "Apply-button": "Apply",
+    "deadline": "Deadline: 30.06.2026",
+    "mission": {
       "title": "Mission",
       "text": "Empower next-gen energy leaders for the green transition through a 24-month Erasmus+ KA220-HED partnership."
-      },
-      "vision": {
+    },
+    "vision": {
       "title": "Vision",
       "text": "Co-create an interdisciplinary master's course on energy communities, pilot it in a summer school, and produce localized playbooks for North Macedonia, Bosnia & Herzegovina, Greece and Poland."
-      },
-      "goal": {
+    },
+    "goal": {
       "title": "Goal",
       "text": "Accelerate citizen-driven renewable energy adoption through education and practical guides."
-      },
-      "consortium": "Consortium",
-      "leader": "Leader",
-      "partner": "Partner",
-      "workPackages": "Work packages",
-      "wp1": {
-        "title": "Project Management",
-        "text": "Ensures smooth coordination, progress reporting, and financial transparency throughout the 24-month duration."
-      },
-      "wp2": {
-        "title": "Curriculum Creation",
-        "text": "Development of a 12-week interdisciplinary master's course integrating policy, technology, environment, society and economics of energy communities."
-      },
-      "wp3": {
-        "title": "Testing & International Summer School",
-        "text": "A 5-day intensive summer school hosted in North Macedonia. Twelve students (3 per partner university) test the curriculum through lectures, workshops and case studies."
-      },
-      "wp4": {
-        "title": "Localized Playbooks on Energy Communities",
-        "text": "Led by KUT — four country-specific practical guides for municipalities, citizens and SMEs to establish energy communities, published in Polish, Macedonian, Greek and Bosnian."
-      },
-      "timeline": "Timeline",
-      "tl1": { "date": "Oct – Dec 2025", "text": "Needs assessment and course structure design" },
-      "tl2": { "date": "Jan – Sep 2026", "text": "Course content development" },
-      "tl3": { "date": "Feb – Apr 2026", "text": "Internal review workshop" },
-      "tl4": { "date": "May – Sep 2026", "text": "Summer School preparation and organisation" },
-      "tl5": { "date": "Oct 2026 – Sep 2027", "text": "Playbook drafting, refinement, dissemination and course implementation" }
-
     },
-    "Internship": {
-  "badge": "Outgoing students · SMT",
-  "title": "Internship",
-  "subtitle": "Complete a work placement at a company, institution or organisation in a programme country.",
-  "infoTitle": "General information",
-  "info": [
-    "Applications are constantly open, or remain open until the last available mobility.",
-    "Internships can be undertaken during each study cycle, or immediately after graduation as a recent graduate — apply while still holding student status; departure must be within one year of completing studies.",
-    "The chosen institution, enterprise or company must be located in a country participating in Erasmus+.",
-    "The internship may last from 2 to 12 months."
-  ],
-  "skillsTitle": "Most valuable areas for digital competencies",
-  "skills": [
-    "Digital marketing",
-    "App / website / script design",
-    "Network installation & management",
-    "Cybersecurity",
-    "Programming & robot training",
-    "AI applications"
-  ],
-  "howTitle": "How it works",
-  "step1": {
-    "label": "Step 1 · Find a placement",
-    "items": [
-      "Fill in the online form — Erasmus+ Internships.",
-      "Fill in and collect all required signatures on the questionnaire; once qualified, you will be notified.",
-      "With your Faculty Coordinator, prepare the Learning Agreement for Traineeship and Training Agreement — both accepted before your internship begins."
-    ],
-    "link": "Faculty Coordinators"
-  },
-  "step2": {
-    "label": "Step 2 · Before the internship",
-    "items": [
-      "At least 5 weeks before departure, submit the \"wniosek wyjazdowy\" form (printed on both sides) in room 4.20C.",
-      "Your bank account must be in euro to receive the grant.",
-      "The financial agreement must be signed a week before departure.",
-      "Complete the online language test once you receive access."
-    ]
-  },
-  "step3": {
-    "label": "Step 3 · After the mobility",
-    "items": [
-      "Submit a hard copy of the Certificate of Attendance.",
-      "Send a short testimony of your mobility to the Department of International Cooperation."
-    ]
+    "consortium": "Consortium",
+    "leader": "Leader",
+    "partner": "Partner",
+    "workPackages": "Work packages",
+    "wp1": {
+      "title": "Project Management",
+      "text": "Ensures smooth coordination, progress reporting, and financial transparency throughout the 24-month duration."
+    },
+    "wp2": {
+      "title": "Curriculum Creation",
+      "text": "Development of a 12-week interdisciplinary master's course integrating policy, technology, environment, society and economics of energy communities."
+    },
+    "wp3": {
+      "title": "Testing & International Summer School",
+      "text": "A 5-day intensive summer school hosted in North Macedonia. Twelve students (3 per partner university) test the curriculum through lectures, workshops and case studies."
+    },
+    "wp4": {
+      "title": "Localized Playbooks on Energy Communities",
+      "text": "Led by KUT — four country-specific practical guides for municipalities, citizens and SMEs to establish energy communities, published in Polish, Macedonian, Greek and Bosnian."
+    },
+    "timeline": "Timeline",
+    "tl1": {
+      "date": "Oct – Dec 2025",
+      "text": "Needs assessment and course structure design"
+    },
+    "tl2": {
+      "date": "Jan – Sep 2026",
+      "text": "Course content development"
+    },
+    "tl3": {
+      "date": "Feb – Apr 2026",
+      "text": "Internal review workshop"
+    },
+    "tl4": {
+      "date": "May – Sep 2026",
+      "text": "Summer School preparation and organisation"
+    },
+    "tl5": {
+      "date": "Oct 2026 – Sep 2027",
+      "text": "Playbook drafting, refinement, dissemination and course implementation"
+    }
   },
   "grantTitle": "Grant rates",
   "grantSub": "Agreement 24 — current rates, by country group.",
@@ -934,4 +901,61 @@
   "pickGroup": "Choose a group to see its countries."
 }
     
+  "Internship": {
+    "badge": "Outgoing students · SMT",
+    "title": "Internship",
+    "subtitle": "Complete a work placement at a company, institution or organisation in a programme country.",
+    "infoTitle": "General information",
+    "info": [
+      "Applications are constantly open, or remain open until the last available mobility.",
+      "Internships can be undertaken during each study cycle, or immediately after graduation as a recent graduate — apply while still holding student status; departure must be within one year of completing studies.",
+      "The chosen institution, enterprise or company must be located in a country participating in Erasmus+.",
+      "The internship may last from 2 to 12 months."
+    ],
+    "skillsTitle": "Most valuable areas for digital competencies",
+    "skills": [
+      "Digital marketing",
+      "App / website / script design",
+      "Network installation & management",
+      "Cybersecurity",
+      "Programming & robot training",
+      "AI applications"
+    ],
+    "howTitle": "How it works",
+    "step1": {
+      "label": "Step 1 · Find a placement",
+      "items": [
+        "Fill in the online form — Erasmus+ Internships.",
+        "Fill in and collect all required signatures on the questionnaire; once qualified, you will be notified.",
+        "With your Faculty Coordinator, prepare the Learning Agreement for Traineeship and Training Agreement — both accepted before your internship begins."
+      ],
+      "link": "Faculty Coordinators"
+    },
+    "step2": {
+      "label": "Step 2 · Before the internship",
+      "items": [
+        "At least 5 weeks before departure, submit the \"wniosek wyjazdowy\" form (printed on both sides) in room 4.20C.",
+        "Your bank account must be in euro to receive the grant.",
+        "The financial agreement must be signed a week before departure.",
+        "Complete the online language test once you receive access."
+      ]
+    },
+    "step3": {
+      "label": "Step 3 · After the mobility",
+      "items": [
+        "Submit a hard copy of the Certificate of Attendance.",
+        "Send a short testimony of your mobility to the Department of International Cooperation."
+      ]
+    },
+    "grantTitle": "Grant rates",
+    "grantSub": "Agreement 24 — current rates, by country group.",
+    "group1": "Group I — 820 EUR/month",
+    "group2": "Group II — 820 EUR/month",
+    "group3": "Group III — 750 EUR/month",
+    "grantNote": "Groups I and II both receive 820 EUR/month, Group III receives 750 EUR/month. Students who received a social scholarship the semester before mobility get an additional 250 EUR/month. Lump-sum travel rates match those on the Studies page.",
+    "offersTitle": "Internship offers",
+    "ctaTitle": "Have a placement in mind?",
+    "ctaText": "Contact your Faculty Coordinator or the Department of International Cooperation.",
+    "ctaButton": "Contact us"
+  }
 }
