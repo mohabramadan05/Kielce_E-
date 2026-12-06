@@ -865,7 +865,73 @@
   "offersTitle": "Internship offers",
   "ctaTitle": "Have a placement in mind?",
   "ctaText": "Contact your Faculty Coordinator or the Department of International Cooperation.",
-  "ctaButton": "Contact us"
+  "ctaButton": "Contact us",
+  "showAll": "Show all",
+  "pickGroup": "Choose a group to see its countries."
+},
+"Studies": {
+  "badge": "Outgoing students · SMS",
+  "title": "Studies",
+  "subtitle": "Spend one or two semesters studying at a partner university abroad — here's the step-by-step process.",
+  "howTitle": "How it works",
+  "step1": {
+    "label": "Step 1 · Choose the host university",
+    "items": [
+      "Choose the university where you would like to complete part of your studies.",
+      "Check the website for nomination/application deadlines and available courses — compare with your syllabus and draft a study programme."
+    ],
+    "link": "Partner universities"
+  },
+  "step2": {
+    "label": "Step 2 · Submit the application form",
+    "items": [
+      "Fill in the online form and submit all required documents to the office.",
+      "Sign and collect signatures on the questionnaire, and submit to your Faculty Coordinator by the deadline."
+    ],
+    "link": "Faculty Coordinators"
+  },
+  "step3": {
+    "label": "Step 3 · Prepare the required documents",
+    "items": [
+      "Prepare the Credits Sheet (karta zaliczeń), approved by your Faculty Coordinator.",
+      "Log in to USOS, open your granted mobility, fill in required info.",
+      "Prepare an Online Learning Agreement, supported by KUT and the host university."
+    ]
+  },
+  "step4": {
+    "label": "Step 4 · Before the mobility",
+    "items": [
+      "Stay in touch with the host university.",
+      "5 weeks before departure, submit the \"wniosek wyjazdowy\" form in room 4.20C.",
+      "Your bank account must be in euro; sign the financial agreement a week before departure.",
+      "Complete the online language test once access is granted."
+    ]
+  },
+  "step5": {
+    "label": "Step 5 · After the mobility",
+    "items": [
+      "Submit a hard copy of the Certificate of Attendance.",
+      "Send a short testimony of your mobility to the Department of International Cooperation."
+    ]
+  },
+  "grantTitle": "Grant rates",
+  "grantSub": "Agreement 24 — current rates, by country group.",
+  "group1": "Group I — 670 EUR/month",
+  "group2": "Group II — 670 EUR/month",
+  "group3": "Group III — 600 EUR/month",
+  "grantNote": "Groups I and II both receive 670 EUR/month, Group III receives 600 EUR/month. Students who received a social scholarship the semester before mobility get an additional 250 EUR/month.",
+  "lumpTitle": "Lump sum for travel",
+  "lumpSub": "Amount per participant, by distance to the host city.",
+  "green": "Green travel",
+  "standard": "Standard",
+  "lumpNote": "Green travel and standard lump sums cannot be granted together. For distances under 499 km, choose a low-carbon means of transport.",
+  "distance": "Distance calculator",
+  "resourcesTitle": "Resources",
+  "ctaTitle": "Questions about your application?",
+  "ctaText": "Contact your Faculty Coordinator or the Department of International Cooperation.",
+  "ctaButton": "Contact us",
+  "showAll": "Show all",
+  "pickGroup": "Choose a group to see its countries."
 }
     
 }

@@ -863,6 +863,72 @@
   "offersTitle": "Oferty praktyk",
   "ctaTitle": "Masz upatrzone miejsce praktyk?",
   "ctaText": "Skontaktuj się z koordynatorem wydziałowym lub Działem Współpracy Międzynarodowej.",
-  "ctaButton": "Skontaktuj się"
+  "ctaButton": "Skontaktuj się",
+  "showAll": "Pokaż wszystkie",
+  "pickGroup": "Wybierz grupę, aby zobaczyć jej kraje."
+},
+"Studies": {
+  "badge": "Studenci wyjeżdżający · SMS",
+  "title": "Studia",
+  "subtitle": "Spędź jeden lub dwa semestry na uczelni partnerskiej za granicą — oto proces krok po kroku.",
+  "howTitle": "Jak to działa",
+  "step1": {
+    "label": "Krok 1 · Wybierz uczelnię przyjmującą",
+    "items": [
+      "Wybierz uczelnię, na której chcesz zrealizować część studiów.",
+      "Sprawdź na stronie uczelni terminy nominacji/aplikacji oraz dostępne kursy — porównaj je ze swoim sylabusem i przygotuj projekt programu studiów."
+    ],
+    "link": "Uczelnie partnerskie"
+  },
+  "step2": {
+    "label": "Krok 2 · Złóż formularz zgłoszeniowy",
+    "items": [
+      "Wypełnij formularz online i prześlij wszystkie wymagane dokumenty do biura.",
+      "Podpisz kwestionariusz, zbierz wymagane podpisy i złóż go koordynatorowi wydziałowemu w wyznaczonym terminie."
+    ],
+    "link": "Koordynatorzy wydziałowi"
+  },
+  "step3": {
+    "label": "Krok 3 · Przygotuj wymagane dokumenty",
+    "items": [
+      "Przygotuj kartę zaliczeń zatwierdzoną przez koordynatora wydziałowego.",
+      "Zaloguj się do USOS, otwórz przyznaną mobilność i uzupełnij wymagane informacje.",
+      "Przygotuj Online Learning Agreement, zaakceptowany przez PŚk i uczelnię przyjmującą."
+    ]
+  },
+  "step4": {
+    "label": "Krok 4 · Przed wyjazdem",
+    "items": [
+      "Pozostań w kontakcie z uczelnią przyjmującą.",
+      "Na 5 tygodni przed wyjazdem złóż „wniosek wyjazdowy” w pokoju 4.20C.",
+      "Twoje konto bankowe musi być w euro; umowę finansową podpisz tydzień przed wyjazdem.",
+      "Po otrzymaniu dostępu wykonaj online test językowy."
+    ]
+  },
+  "step5": {
+    "label": "Krok 5 · Po mobilności",
+    "items": [
+      "Złóż papierową wersję Zaświadczenia o pobycie.",
+      "Prześlij krótką opinię o swoim wyjeździe do Działu Współpracy Międzynarodowej."
+    ]
+  },
+  "grantTitle": "Stawki stypendium",
+  "grantSub": "Umowa 24 — aktualne stawki według grup krajów.",
+  "group1": "Grupa I — 670 EUR/miesiąc",
+  "group2": "Grupa II — 670 EUR/miesiąc",
+  "group3": "Grupa III — 600 EUR/miesiąc",
+  "grantNote": "Grupy I i II otrzymują po 670 EUR miesięcznie, grupa III — 600 EUR miesięcznie. Studenci, którzy w semestrze poprzedzającym wyjazd otrzymywali stypendium socjalne, dostają dodatkowo 250 EUR miesięcznie.",
+  "lumpTitle": "Ryczałt na podróż",
+  "lumpSub": "Kwota na uczestnika, w zależności od odległości do miasta uczelni przyjmującej.",
+  "green": "Podróż ekologiczna",
+  "standard": "Standardowa",
+  "lumpNote": "Ryczałtu na podróż ekologiczną i standardowego nie można przyznać jednocześnie. Przy odległościach poniżej 499 km wybierz niskoemisyjny środek transportu.",
+  "distance": "Kalkulator odległości",
+  "resourcesTitle": "Materiały",
+  "ctaTitle": "Masz pytania dotyczące aplikacji?",
+  "ctaText": "Skontaktuj się z koordynatorem wydziałowym lub Działem Współpracy Międzynarodowej.",
+  "ctaButton": "Skontaktuj się",
+  "showAll": "Pokaż wszystkie",
+  "pickGroup": "Wybierz grupę, aby zobaczyć jej kraje."
 }
 }
