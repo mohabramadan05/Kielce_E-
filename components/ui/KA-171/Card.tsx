@@ -41,10 +41,10 @@ export default async function Card(){
                 <div key={A.titleKey} className="border border-line bg-bg rounded-2xl p-4">
                     <h1 className="text-l font-bold">{t(A.titleKey)}</h1>
                     {A.link.map((l) => (
-                        <a
-                            key={t(l.labelKey)} href={t(l.href)} target="_blank" className="text-sm text-brand-ink hover:underline flex flex-col pt-2">
+                        <span
+                            key={t(l.labelKey)} className="text-sm text-brand-ink hover:underline flex flex-col pt-2">
                                 {t(l.labelKey)} →
-                        </a>  
+                        </span>  
                     ))}
                 </div>    
             ))}
