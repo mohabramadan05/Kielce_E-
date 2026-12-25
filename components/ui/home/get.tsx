@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { ArrowRight, LogOut, ExternalLink, Globe, Flag } from "lucide-react";
 
 export default async function GetStarted() {

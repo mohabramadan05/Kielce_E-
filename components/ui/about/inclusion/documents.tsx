@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 
 import { ArrowDownToLine } from "lucide-react";
 
@@ -35,7 +36,7 @@ export function Documents({
           </div>
 
           <a
-            href="/assets/Strategia-wlaczenia.pdf"
+            href={asset("/assets/Strategia-wlaczenia.pdf")}
             download="Strategia-wlaczenia.pdf"
             className="inline-flex shrink-0 items-center gap-3 rounded-full bg-white px-6 py-3 font-semibold text-[#11406e] transition hover:bg-gray-100"
           >

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 
 import enMessages from "@/messages/en.json";
 import plMessages from "@/messages/pl.json";
@@ -96,7 +97,7 @@ export function getNews(locale: string): NewsArticle[] {
       return {
         slug: article.slug,
         date: article.date,
-        image: article.image,
+        image: article.image && asset(article.image),
         title: translation.title,
         description: translation.description,
         content: translation.content,

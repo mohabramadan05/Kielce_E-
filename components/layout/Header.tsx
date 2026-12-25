@@ -5,7 +5,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 import Image from "next/image";
 import logo from "../../assets/logo-uni.png";
 import type { NavItem } from "@/types/nav";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 
 export async function Header() {
   const t = await getTranslations("Header");

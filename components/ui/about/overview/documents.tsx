@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 
 import {
   BookOpen,
@@ -32,17 +33,17 @@ export default function Documents({
     {
       key: "charter",
       name: charter,
-      href: documentLinks.charter,
+      href: asset(documentLinks.charter),
     },
     {
       key: "policy",
       name: policy,
-      href: documentLinks.policy,
+      href: asset(documentLinks.policy),
     },
     {
       key: "inclusion",
       name: inclusion,
-      href: documentLinks.inclusion,
+      href: asset(documentLinks.inclusion),
     },
   ];
 

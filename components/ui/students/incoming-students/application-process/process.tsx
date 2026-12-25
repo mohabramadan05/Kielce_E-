@@ -1,4 +1,4 @@
-
+import { Link } from "@/i18n/navigation";
 import {
   GraduationCap,
   ClipboardCheck,
@@ -41,7 +41,7 @@ function renderText(text: string) {
       const external = href.startsWith("http");
 
       return (
-        <a
+        <Link
           key={index}
           href={href}
           target={external ? "_blank" : undefined}
@@ -59,7 +59,7 @@ function renderText(text: string) {
           "
         >
           {part}
-        </a>
+        </Link>
       );
     }
 

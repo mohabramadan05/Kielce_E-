@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import { getTranslations, getLocale } from "next-intl/server";
 import { Countries } from "@/data/KA-171";
 
@@ -11,7 +12,7 @@ export default async function Card() {
       {Countries.map((c) => (
         <div key={c.code} className="flex flex-row border-shadow-md rounded-3xl bg-surface/50 shadow-md backdrop-blur-md hover:*:-translate-y-1 hover:shadow-xl transition-all duration-300">
             <div className="relative w-1/3 h-50  shrink-0">
-                <img src={`/flags/${c.code}.svg`} alt="" className=" absolute inset-0 h-full w-auto object-cover rounded-2xl" />
+                <img src={asset(`/flags/${c.code}.svg`)} alt="" className=" absolute inset-0 h-full w-auto object-cover rounded-2xl" />
                 <div className="absolute inset-0 bg-linear-to-r from-transparent to-surface" />
             </div>
             <div className="flex flex-1 flex-col  z-10 p-4">

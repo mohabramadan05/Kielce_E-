@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 
 import {
   BusFront,
@@ -18,7 +19,7 @@ type CampusProps = {
   ticketNote: string;
 };
 
-const campusMap = "/images/map.jpg";
+const campusMap = asset("/images/map.jpg");
 
 export function Campus({
   title,

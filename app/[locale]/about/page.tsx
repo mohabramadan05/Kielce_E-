@@ -1,4 +1,4 @@
-
+import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
 import {
   getTranslations,
@@ -128,12 +128,12 @@ export default async function AboutPage({
             </p>
           </div>
 
-          <a
-            href={`/${locale}/students/partner-universities`}
+          <Link
+            href="/students/partner-universities"
             className="inline-flex shrink-0 items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-[#11406e] transition hover:bg-gray-100"
           >
             {t("ctaButton")}
-          </a>
+          </Link>
         </div>
       </section>
 

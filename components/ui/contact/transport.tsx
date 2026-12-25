@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 
 type TransportProps = {
   title: string;
@@ -12,7 +13,7 @@ type TransportProps = {
 const apps = [
   {
     name: "Jakdojade",
-    image: "/images/jak.png",
+    image: asset("/images/jak.png"),
     descriptionKey: "jakdojade" as const,
     apple:
       "https://apps.apple.com/pl/app/jakdojade-timetables/id506795511",
@@ -21,7 +22,7 @@ const apps = [
   },
   {
     name: "Bolt",
-    image: "/images/bolt.png",
+    image: asset("/images/bolt.png"),
     descriptionKey: "bolt" as const,
     apple:
       "https://apps.apple.com/pl/app/bolt-request-a-ride/id675033630",
@@ -30,7 +31,7 @@ const apps = [
   },
   {
     name: "Uber",
-    image: "/images/uber.png",
+    image: asset("/images/uber.png"),
     descriptionKey: "uber" as const,
     apple:
       "https://apps.apple.com/pl/app/uber-rides-eats-and-more/id368677368",
@@ -157,13 +158,13 @@ export function Transport({
               <div className="flex flex-col items-center gap-2">
                 <StoreBadge
                   href={app.apple}
-                  image="/images/app-store.svg"
+                  image={asset("/images/app-store.svg")}
                   alt={`${appStoreLabel}: ${app.name}`}
                 />
 
                 <StoreBadge
                   href={app.android}
-                  image="/images/google-play.svg"
+                  image={asset("/images/google-play.svg")}
                   alt={`${googlePlayLabel}: ${app.name}`}
                 />
               </div>

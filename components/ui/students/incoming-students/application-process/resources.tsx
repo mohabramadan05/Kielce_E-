@@ -1,4 +1,4 @@
-
+import { Link } from "@/i18n/navigation";
 import {
   ArrowUpRight,
   FileDown,
@@ -89,7 +89,7 @@ export function Resources({
           const external = resource.href.startsWith("http");
 
           return (
-            <a
+            <Link
               key={resource.title}
               href={resource.href}
               target={external ? "_blank" : undefined}
@@ -110,7 +110,7 @@ export function Resources({
                 size={19}
                 className="shrink-0 text-brand-ink"
               />
-            </a>
+            </Link>
           );
         })}
       </div>

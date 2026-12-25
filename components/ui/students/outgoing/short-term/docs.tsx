@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { MoveUpRight } from "lucide-react";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 export default async function Funding() {
   const t = await getTranslations("short-term");
   const items = t.raw("required_documents.items") as string[];

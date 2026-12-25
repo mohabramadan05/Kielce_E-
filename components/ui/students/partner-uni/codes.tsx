@@ -5,7 +5,7 @@ import wisge from "../../../../assets/logo-wisge.png";
 import wmibm from "../../../../assets/logo-wmibm.png";
 import wzimk from "../../../../assets/logo-wzimk.png";
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 
 export default async function Codes() {
   const t = await getTranslations("partner");

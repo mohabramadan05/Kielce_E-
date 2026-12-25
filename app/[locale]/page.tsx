@@ -5,7 +5,6 @@ import Testimonials from "../../components/ui/home/testimonials";
 import GetStarted from "../../components/ui/home/get";
 import Contact from "../../components/ui/home/contact";
 
-export const instant = false
 export default async function Home({
   params,
 }: {

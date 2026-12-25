@@ -1,4 +1,5 @@
 "use client";
+import { asset } from "@/lib/asset";
 
 import { useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
@@ -58,7 +59,7 @@ export default function GrantExplorer({ ns }: { ns: string }) {
             <ul className="space-y-1.5">
               {current.codes.map((c) => (
                 <li key={c} className="flex items-center gap-2 text-sm text-fg-2">
-                  <img src={`/flags/${c}.svg`} alt="" className="h-3.5 w-5 rounded-sm object-cover" />
+                  <img src={asset(`/flags/${c}.svg`)} alt="" className="h-3.5 w-5 rounded-sm object-cover" />
                   {names.of(c.toUpperCase())}
                 </li>
               ))}

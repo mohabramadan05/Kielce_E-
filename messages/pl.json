@@ -503,14 +503,14 @@
     "registration": {
       "title": "Rejestracja po nominacji",
       "acceptanceEmail": "Po nominacji student otrzymuje od Politechniki Świętokrzyskiej wiadomość powitalną lub o akceptacji, zawierającą instrukcje i dane dostępowe do [Portalu rejestracji IRK](https://irk.usos.tu.kielce.pl/).",
-      "irkAccount": "Student musi zarejestrować się w [Portalu rejestracji IRK](https://irk.usos.tu.kielce.pl/) i złożyć wniosek Erasmus+ na PŚk. W razie dodatkowej pomocy zapoznaj się z [Wytycznymi dla studentów przyjeżdżających](/en/students/incoming)."
+      "irkAccount": "Student musi zarejestrować się w [Portalu rejestracji IRK](https://irk.usos.tu.kielce.pl/) i złożyć wniosek Erasmus+ na PŚk. W razie dodatkowej pomocy zapoznaj się z [Wytycznymi dla studentów przyjeżdżających](/students/incoming)."
     },
     "beforeArrival": {
       "title": "Dokumenty i przygotowania przed przyjazdem",
       "insurance": "Wykup ważne ubezpieczenie zdrowotne i prześlij skan polisy do swojego wniosku w [Portalu rejestracji IRK](https://irk.usos.tu.kielce.pl/).",
-      "learningAgreement": "Przygotuj Learning Agreement w porozumieniu z [koordynatorami wydziałowymi Erasmus+](/en/students/coordinators) na Politechnice Świętokrzyskiej.",
+      "learningAgreement": "Przygotuj Learning Agreement w porozumieniu z [koordynatorami wydziałowymi Erasmus+](/students/coordinators) na Politechnice Świętokrzyskiej.",
       "approval": "Learning Agreement musi zostać zatwierdzony przez odpowiednie osoby na uczelni macierzystej i na PŚk. Zatwierdzony dokument należy przesłać na [konto IRK](https://irk.usos.tu.kielce.pl/) studenta.",
-      "acceptanceLetter": "List akceptacyjny wystawiają [koordynatorzy wydziałowi Erasmus+](/en/students/coordinators), a udostępniany jest na [koncie IRK](https://irk.usos.tu.kielce.pl/) studenta przed przyjazdem. W razie potrzeby może być użyty do celów wizowych.",
+      "acceptanceLetter": "List akceptacyjny wystawiają [koordynatorzy wydziałowi Erasmus+](/students/coordinators), a udostępniany jest na [koncie IRK](https://irk.usos.tu.kielce.pl/) studenta przed przyjazdem. W razie potrzeby może być użyty do celów wizowych.",
       "bankDetails": "Podaj dane swojego konta bankowego, aby można było przygotować umowę o dofinansowanie Erasmus+ po zatwierdzeniu Learning Agreement. Możesz zapoznać się z [przykładem umowy o dofinansowanie](https://erasmus.tu.kielce.pl/wp-content/uploads/2025/02/zalacznik-6-umowa-student-2023-en-2.docx).",
       "financialForm": "Wypełnij [formularz informacji do celów finansowych i administracyjnych](https://erasmus.tu.kielce.pl/wp-content/uploads/2024/01/SMS-incoming-application-form_KUT-info-FINANCIAL.docx) i prześlij go do Działu Współpracy Międzynarodowej uczelni.",
       "grantSignature": "Umowę o dofinansowanie muszą podpisać student i przedstawiciel PŚk. Powinna zostać podpisana przed rozpoczęciem mobilności, choć podpisanie zaraz po przyjeździe może zostać zaakceptowane."
@@ -535,7 +535,7 @@
       },
       "changesApproval": {
         "title": "Zatwierdzanie zmian",
-        "description": "Przywołana procedura wymaga zatwierdzenia zmian przez obie uczelnie w ciągu jednego miesiąca od rozpoczęcia zajęć. Student musi wypełnić część Learning Agreement dotyczącą okresu mobilności, uzyskać zatwierdzenie uczelni macierzystej, a następnie [koordynatora wydziałowego PŚk](/en/students/coordinators). Niezatwierdzone zmiany mogą prowadzić do nieuznania zaliczeń lub obowiązku zwrotu środków."
+        "description": "Przywołana procedura wymaga zatwierdzenia zmian przez obie uczelnie w ciągu jednego miesiąca od rozpoczęcia zajęć. Student musi wypełnić część Learning Agreement dotyczącą okresu mobilności, uzyskać zatwierdzenie uczelni macierzystej, a następnie [koordynatora wydziałowego PŚk](/students/coordinators). Niezatwierdzone zmiany mogą prowadzić do nieuznania zaliczeń lub obowiązku zwrotu środków."
       }
     },
     "fundingNote": "Kwoty stypendiów, harmonogram płatności i czas trwania mobilności podane powyżej pochodzą z wcześniejszej procedury uczelni dla konkretnego schematu mobilności międzynarodowej Erasmus+. Rzeczywiste warunki określają obowiązujący nabór, [Przewodnik po programie Erasmus+](https://erasmus-plus.ec.europa.eu/erasmus-programme-guide) oraz podpisana przez studenta umowa o dofinansowanie.",
@@ -747,7 +747,7 @@
       "buttons": [
         {
           "label": "Znajdź swojego koordynatora →",
-          "target": "/coordinators"
+          "target": "/students/coordinators"
         },
         {
           "label": "Skontaktuj się z nami →",

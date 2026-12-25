@@ -503,14 +503,14 @@
     "registration": {
       "title": "Registration After Nomination",
       "acceptanceEmail": "Once nominated, the student receives a welcome or acceptance email from Kielce University of Technology containing instructions and access details for the [IRK Registration Portal](https://irk.usos.tu.kielce.pl/).",
-      "irkAccount": "The student must register through the [IRK Registration Portal](https://irk.usos.tu.kielce.pl/) and submit an Erasmus+ application to KUT. For additional assistance, consult the [Incoming Students Guidelines](/en/students/incoming)."
+      "irkAccount": "The student must register through the [IRK Registration Portal](https://irk.usos.tu.kielce.pl/) and submit an Erasmus+ application to KUT. For additional assistance, consult the [Incoming Students Guidelines](/students/incoming)."
     },
     "beforeArrival": {
       "title": "Documents and Preparation Before Arrival",
       "insurance": "Obtain valid health insurance and upload a scan of the insurance policy to your application in the [IRK Registration Portal](https://irk.usos.tu.kielce.pl/).",
-      "learningAgreement": "Prepare the Learning Agreement in consultation with the [Erasmus+ Faculty Coordinators](/en/students/coordinators) at Kielce University of Technology.",
+      "learningAgreement": "Prepare the Learning Agreement in consultation with the [Erasmus+ Faculty Coordinators](/students/coordinators) at Kielce University of Technology.",
       "approval": "The Learning Agreement must be approved by the responsible representatives at both the home university and KUT. The approved document must be uploaded to the student's [IRK account](https://irk.usos.tu.kielce.pl/).",
-      "acceptanceLetter": "An Acceptance Letter is issued by the [Erasmus+ Faculty Coordinators](/en/students/coordinators) and made available in the student's [IRK account](https://irk.usos.tu.kielce.pl/) before arrival. It may be used for visa purposes when required.",
+      "acceptanceLetter": "An Acceptance Letter is issued by the [Erasmus+ Faculty Coordinators](/students/coordinators) and made available in the student's [IRK account](https://irk.usos.tu.kielce.pl/) before arrival. It may be used for visa purposes when required.",
       "bankDetails": "Provide your bank account information so the Erasmus+ grant agreement can be prepared after the Learning Agreement has been approved. You can consult the [Grant Agreement Sample](https://erasmus.tu.kielce.pl/wp-content/uploads/2025/02/zalacznik-6-umowa-student-2023-en-2.docx).",
       "financialForm": "Complete the [Information for Financial and Administrative Purposes form](https://erasmus.tu.kielce.pl/wp-content/uploads/2024/01/SMS-incoming-application-form_KUT-info-FINANCIAL.docx) and submit it to the university's International Cooperation Department.",
       "grantSignature": "The grant agreement must be signed by the student and a KUT representative. It should be signed before the mobility period starts, although signing immediately after arrival may be accepted."
@@ -535,7 +535,7 @@
       },
       "changesApproval": {
         "title": "Approval of Changes",
-        "description": "The referenced procedure requires changes to be approved by both universities within one month from the start of classes. The student must complete the During the Mobility part of the Learning Agreement, obtain approval from the home university and then from the relevant [KUT Faculty Coordinator](/en/students/coordinators). Unapproved changes may lead to academic non-recognition or repayment obligations."
+        "description": "The referenced procedure requires changes to be approved by both universities within one month from the start of classes. The student must complete the During the Mobility part of the Learning Agreement, obtain approval from the home university and then from the relevant [KUT Faculty Coordinator](/students/coordinators). Unapproved changes may lead to academic non-recognition or repayment obligations."
       }
     },
     "fundingNote": "The grant amounts, payment schedule and mobility durations above are taken from the previous university procedure for a specific Erasmus+ international mobility scheme. The applicable call, the [Erasmus+ Programme Guide](https://erasmus-plus.ec.europa.eu/erasmus-programme-guide), and the student's signed Grant Agreement determine the actual conditions.",
@@ -747,7 +747,7 @@
       "buttons": [
         {
           "label": "Find your coordinator →",
-          "target": "/coordinators"
+          "target": "/students/coordinators"
         },
         {
           "label": "Contact us →",
