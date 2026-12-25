@@ -30,7 +30,7 @@ export default async function GetStarted() {
           </p>
         </Link>
         <Link
-          href="/students/incoming"
+          href="/students/outgoing"
           className="group relative flex w-full  flex-col rounded-3xl border-t-[3px] border-t-[#1e3a5f] bg-surface p-8 shadow-[0_4px_20px_rgba(15,23,42,0.06)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(15,23,42,0.10)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e3a5f] focus-visible:ring-offset-2"
         >
           <div className="mb-10 flex items-start justify-between">
@@ -50,7 +50,7 @@ export default async function GetStarted() {
           </p>
         </Link>
         <Link
-          href="/students/incoming"
+          href="/students/partner-universities"
           className="group relative flex w-full  flex-col rounded-3xl border-t-[3px] border-t-[#1e3a5f] bg-surface p-8 shadow-[0_4px_20px_rgba(15,23,42,0.06)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(15,23,42,0.10)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e3a5f] focus-visible:ring-offset-2"
         >
           <div className="mb-10 flex items-start justify-between">
@@ -70,7 +70,7 @@ export default async function GetStarted() {
           </p>
         </Link>
         <Link
-          href="/students/incoming"
+          href="/ka171"
           className="group relative flex w-full  flex-col rounded-3xl border-t-[3px] border-t-[#1e3a5f] bg-surface p-8 shadow-[0_4px_20px_rgba(15,23,42,0.06)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(15,23,42,0.10)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e3a5f] focus-visible:ring-offset-2"
         >
           <div className="mb-10 flex items-start justify-between">
